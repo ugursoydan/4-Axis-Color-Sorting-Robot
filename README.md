@@ -1,6 +1,6 @@
 # 4-Axis Color Sorting Robot Arm (STM32F407)
 
-[Robot_Design.jpeg]
+![Robot_Design.jpeg]
 
 An automated 4-DOF color-sorting robotic arm powered by an **STM32F407** microcontroller, combining inverse kinematics, closed-loop encoder-based PID motor control, and I2C color sensing.
 
