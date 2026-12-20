@@ -1,0 +1,37 @@
+# STM32CubeIDE build outputs
+**/Debug/
+**/Release/
+*.elf
+*.bin
+*.hex
+*.list
+*.map
+*.o
+*.d
+*.su
+*.cyclo
+objects.list
+sources.mk
+objects.mk
+
+# Local IDE state and duplicate launch configs
+* (1).launch
+.metadata/
+.vscode/
+.idea/
+
+# SolidWorks temporary lock files
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+*.swp
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
